@@ -173,4 +173,6 @@ func main() {
 	//Kalau dia Me return 2
 
 	fmt.Println(hasilPerkalian)
+
+	//Ini adalah Tambahan Dari Kodingan Saya
 }
